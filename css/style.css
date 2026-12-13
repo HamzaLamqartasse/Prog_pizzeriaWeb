@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Yeseva+One&display=swap');
+:root{--cobalto:#1d3f91;--limone:#f2c230;--pomodoro:#c23b22;--smalto:#fdfdfb;--inchiostro:#17244a}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 Karla,system-ui,sans-serif;color:var(--inchiostro);background:var(--smalto)}
+header{text-align:center;padding:56px 16px 48px;border-bottom:8px solid var(--limone);
+  background-color:var(--cobalto);
+  background-image:radial-gradient(circle at 0 0,transparent 26px,rgba(255,255,255,.16) 27px 30px,transparent 31px),
+    radial-gradient(circle at 100% 100%,transparent 26px,rgba(255,255,255,.16) 27px 30px,transparent 31px),
+    radial-gradient(circle,rgba(242,194,48,.5) 5px,transparent 6px);
+  background-size:64px 64px}
+h1{display:inline-block;margin:0;padding:14px 32px;background:var(--smalto);color:var(--cobalto);border:4px double var(--cobalto);
+  border-radius:48px;font:400 clamp(1.8rem,6vw,3.2rem)/1.2 'Yeseva One',Georgia,serif}
+main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:center;gap:8px;margin:28px 0}
+nav button{font:400 1.15rem 'Yeseva One',Georgia,serif;padding:8px 24px;border:2px solid var(--cobalto);border-radius:40px;background:none;color:var(--cobalto);cursor:pointer}
+nav button.active{background:var(--cobalto);color:#fff}
+nav button:focus-visible{outline:3px solid var(--pomodoro);outline-offset:3px}
+.tm-tab-content{display:none}
+.tm-tab-content.visible{display:block}
+.tm-list-item{display:flex;align-items:center;gap:24px;padding:22px 0;border-bottom:2px dotted #b5c1dd}
+.tm-list-item-img{width:128px;height:128px;flex:none;object-fit:cover;border-radius:50%;border:5px solid var(--smalto);box-shadow:0 0 0 3px var(--cobalto)}
+.tm-list-item-text{flex:1}
+.tm-list-item-name{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin:0;font:400 1.45rem 'Yeseva One',Georgia,serif;color:var(--cobalto)}
+.tm-list-item-price{color:var(--pomodoro)}
+.tm-list-item-description{margin:6px 0 0}
+footer{padding:40px 20px;text-align:center;font-size:.9rem}
+@media(max-width:480px){.tm-list-item{gap:14px}.tm-list-item-img{width:84px;height:84px}nav button{padding:8px 14px}}
