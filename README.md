@@ -6,7 +6,7 @@ Luca Di Fazio, Luca Ibanescu: menù web della Pizzeria bella Napoli.
 Ogni sviluppatore deve aggiungere due portate nel proprio menù:
 
 - **Sviluppatore A Savino**: menù Pizze (branch `savino`)
-- **Sviluppatore B Di Fazio**: menù Dolci (branch `di fazio`)
+- **Sviluppatore B Di Fazio**: menù Dolci (branch `di-fazio`)
 - **Sviluppatore C Ibanescu**: menù Bevande (branch `ibanescu`)
 
 ## Regole di lavoro
