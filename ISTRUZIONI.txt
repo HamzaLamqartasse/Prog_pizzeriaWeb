@@ -1,0 +1,49 @@
+SVILUPPATORE A - menu Pizze - branch menuPizza
+================================================
+In questa cartella ci sono:
+  item1.html, item2.html  = il codice dei tuoi due prodotti
+  img/                    = le immagini dei tuoi due prodotti
+
+Dove vedi NOMEPM scrivi il nome utente GitHub del project manager.
+Aspetta che il PM ti dica che il template e' caricato.
+
+PRIMA VOLTA (una sola volta, in Git Bash)
+  git config --global user.name "Il tuo nome"
+  git config --global user.email "la-tua@email"
+
+PRIMO PRODOTTO
+1. Accetta l'invito che ti arriva per email da GitHub.
+2. Apri Git Bash sul Desktop (tasto destro > Open Git Bash here):
+     git clone https://github.com/NOMEPM/pizzeriaWeb
+     cd pizzeriaWeb
+     git checkout -b menuPizza
+3. Copia i file di img/ di questa cartella dentro la cartella img/ di pizzeriaWeb.
+4. Apri pizzeriaWeb/index.html con il Blocco note. Cerca la sezione "Pizze":
+     <div id="Pizze" class="tm-tab-content">
+       <div class="tm-list">
+   Incolla il contenuto di item1.html subito sotto <div class="tm-list">.
+5. In fondo al file cerca <footer>Men&ugrave; curato da:</footer>
+   e aggiungi il tuo nome:  curato da: sviluppatoreA
+6. Salva, apri index.html nel browser e controlla che il prodotto si veda.
+7. In Git Bash:
+     git add -A
+     git commit -m "svi-A aggiunto I item pizze"
+     git push origin menuPizza
+   (la prima volta si apre il browser: accedi a GitHub e autorizza)
+8. Su GitHub: Pull requests > New pull request > scegli menuPizza > Create pull request.
+   Avvisa il PM.
+
+Se il PM chiede modifiche: correggi i file, poi git add -A, git commit -m "svi-A correzione"
+e git push origin menuPizza. La pull request si aggiorna da sola.
+
+SECONDO PRODOTTO (dopo che il PM ha unito il primo)
+     git checkout main
+     git pull origin main
+     git checkout menuPizza
+     git merge main
+   Se si apre un editor, salva e chiudi.
+   Incolla item2.html sotto il primo prodotto, poi:
+     git add -A
+     git commit -m "svi-A aggiunto II item pizze"
+     git push origin menuPizza
+   Se la pull request e' gia' chiusa, aprine una nuova come al punto 8.
